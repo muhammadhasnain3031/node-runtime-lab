@@ -1,0 +1,12 @@
+{
+  "name": "node-runtime-lab",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "worker": "node main.js",
+    "thread-pool": "node thread-pool.js",
+    "cluster": "node cluster-demo.js",
+    "event-loop": "node event-loop-demo.js"
+  }
+}
